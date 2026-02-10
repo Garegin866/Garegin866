@@ -22,7 +22,6 @@ Right now I’m pushing deeper into **C++ backend development** (networking, ser
 
 ### Languages
 - **C++ (C++17/20)** — STL, templates, RAII, smart pointers, performance tuning
-- **Go (basic-to-intermediate)** — services, gRPC basics
 - **JavaScript / TypeScript** — React (hooks)
 - SQL
 
