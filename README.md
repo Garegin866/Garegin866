@@ -28,7 +28,7 @@ Right now I’m pushing deeper into **C++ backend development** (networking, ser
 ### Frameworks / Libraries
 - **Qt 5/6, QML** (desktop + cross-platform UI)
 - **gRPC** (unary + streaming)
-- STL, Boost (as needed)
+- STL, Boost
 
 ### Databases
 - **PostgreSQL**
