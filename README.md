@@ -11,7 +11,7 @@ Right now I’m pushing deeper into **C++ backend development** (networking, ser
 
 ---
 
-## 🧠 About me (for recruiters)
+## 🧠 About me
 - Chose C++ because I like **control, performance, and correctness** — I enjoy understanding how things work under the hood.
 - Comfortable owning features end-to-end: design → implementation → debugging → optimization.
 - Strong habits: readable code, reasonable abstractions, profiling before guessing, and testing critical logic.
