@@ -18,7 +18,7 @@ Right now I’m pushing deeper into **C++ backend development** (networking, ser
 
 ---
 
-## 🛠 Tech stack (only what I can defend in an interview)
+## 🛠 Tech stack
 
 ### Languages
 - **C++ (C++17/20)** — STL, templates, RAII, smart pointers, performance tuning
